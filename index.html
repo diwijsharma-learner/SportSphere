@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SportSphere — Where Champions Compete</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;0,700;1,300&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ══════════════════════ NAVBAR ══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">Sport<span class="accent">Sphere</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#tournaments">Tournaments</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#tickets">Tickets</a></li>
+        <li><a href="#live">Live Scores</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#register" class="nav-cta">Join Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ HERO ══════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge fade-up">🏆 Season 2025 Now Open</div>
+      <h1 class="hero-title fade-up delay-1">
+        WHERE<br/>
+        <span class="hero-outline">CHAMPIONS</span><br/>
+        <span class="hero-accent">COMPETE</span>
+      </h1>
+      <p class="hero-sub fade-up delay-2">
+        The ultimate platform for tournament management, live scores,<br/>
+        and player registration across every sport you love.
+      </p>
+      <div class="hero-actions fade-up delay-3">
+        <a href="#register" class="btn btn-primary">Register Now <i class="fa fa-arrow-right"></i></a>
+        <a href="#tournaments" class="btn btn-ghost">View Tournaments</a>
+      </div>
+      <div class="hero-stats fade-up delay-4">
+        <div class="stat"><span class="stat-num" data-target="1200">0</span><span class="stat-label">Athletes</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="84">0</span><span class="stat-label">Tournaments</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="32">0</span><span class="stat-label">Sports</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ TOURNAMENTS ══════════════════════ -->
+  <section class="section tournaments" id="tournaments">
+    <div class="section-header fade-up">
+      <span class="section-tag">⚡ Live &amp; Upcoming</span>
+      <h2>Featured <span class="accent">Tournaments</span></h2>
+      <p>Compete at the highest level. Choose your battlefield.</p>
+    </div>
+    <div class="tournament-grid">
+
+      <div class="t-card fade-up" data-delay="0">
+        <div class="t-card-img" style="background: linear-gradient(135deg,#0a2a4a,#0066cc)">
+          <div class="t-sport-badge">🏸 Badminton</div>
+          <div class="t-status live">● LIVE</div>
+        </div>
+        <div class="t-card-body">
+          <h3>National Badminton Open 2025</h3>
+          <div class="t-meta">
+            <span><i class="fa fa-calendar"></i> Apr 18 – Apr 22, 2025</span>
+            <span><i class="fa fa-location-dot"></i> Mumbai Sports Arena</span>
+          </div>
+          <div class="t-prize">
+            <span class="prize-label">Prize Pool</span>
+            <span class="prize-value">₹5,00,000</span>
+          </div>
+          <div class="t-card-footer">
+            <span class="t-slots">28 / 64 Slots filled</span>
+            <button class="btn-sm btn-accent" onclick="showModal('National Badminton Open 2025')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card fade-up" data-delay="100">
+        <div class="t-card-img" style="background: linear-gradient(135deg,#0a3a1a,#00aa44)">
+          <div class="t-sport-badge">🏏 Cricket</div>
+          <div class="t-status upcoming">● UPCOMING</div>
+        </div>
+        <div class="t-card-body">
+          <h3>Premier League T20 Championship</h3>
+          <div class="t-meta">
+            <span><i class="fa fa-calendar"></i> May 5 – May 20, 2025</span>
+            <span><i class="fa fa-location-dot"></i> DY Patil Stadium, Navi Mumbai</span>
+          </div>
+          <div class="t-prize">
+            <span class="prize-label">Prize Pool</span>
+            <span class="prize-value">₹12,00,000</span>
+          </div>
+          <div class="t-card-footer">
+            <span class="t-slots">12 / 16 Teams registered</span>
+            <button class="btn-sm btn-accent" onclick="showModal('Premier League T20 Championship')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card fade-up" data-delay="200">
+        <div class="t-card-img" style="background: linear-gradient(135deg,#2a0a3a,#8800cc)">
+          <div class="t-sport-badge">🏓 Pickleball</div>
+          <div class="t-status upcoming">● UPCOMING</div>
+        </div>
+        <div class="t-card-body">
+          <h3>India Open Pickleball Invitational</h3>
+          <div class="t-meta">
+            <span><i class="fa fa-calendar"></i> Jun 1 – Jun 3, 2025</span>
+            <span><i class="fa fa-location-dot"></i> NSCI Dome, Worli</span>
+          </div>
+          <div class="t-prize">
+            <span class="prize-label">Prize Pool</span>
+            <span class="prize-value">₹3,50,000</span>
+          </div>
+          <div class="t-card-footer">
+            <span class="t-slots">45 / 128 Slots filled</span>
+            <button class="btn-sm btn-accent" onclick="showModal('India Open Pickleball Invitational')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card fade-up" data-delay="300">
+        <div class="t-card-img" style="background: linear-gradient(135deg,#2a1a00,#cc6600)">
+          <div class="t-sport-badge">⚽ Football</div>
+          <div class="t-status live">● LIVE</div>
+        </div>
+        <div class="t-card-body">
+          <h3>Urban Cup 5-Aside Football</h3>
+          <div class="t-meta">
+            <span><i class="fa fa-calendar"></i> Apr 10 – Apr 14, 2025</span>
+            <span><i class="fa fa-location-dot"></i> Andheri Sports Complex</span>
+          </div>
+          <div class="t-prize">
+            <span class="prize-label">Prize Pool</span>
+            <span class="prize-value">₹2,00,000</span>
+          </div>
+          <div class="t-card-footer">
+            <span class="t-slots">32 / 32 Teams — Full</span>
+            <button class="btn-sm btn-ghost" onclick="showModal('Urban Cup 5-Aside Football')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card fade-up" data-delay="400">
+        <div class="t-card-img" style="background: linear-gradient(135deg,#1a0a0a,#cc0033)">
+          <div class="t-sport-badge">🎾 Tennis</div>
+          <div class="t-status upcoming">● UPCOMING</div>
+        </div>
+        <div class="t-card-body">
+          <h3>SphereCourt Tennis Masters</h3>
+          <div class="t-meta">
+            <span><i class="fa fa-calendar"></i> Jul 12 – Jul 18, 2025</span>
+            <span><i class="fa fa-location-dot"></i> Balewadi Sports Complex, Pune</span>
+          </div>
+          <div class="t-prize">
+            <span class="prize-label">Prize Pool</span>
+            <span class="prize-value">₹8,00,000</span>
+          </div>
+          <div class="t-card-footer">
+            <span class="t-slots">6 / 32 Slots filled</span>
+            <button class="btn-sm btn-accent" onclick="showModal('SphereCourt Tennis Masters')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-card fade-up" data-delay="500">
+        <div class="t-card-img" style="background: linear-gradient(135deg,#001a2a,#0099bb)">
+          <div class="t-sport-badge">🏊 Swimming</div>
+          <div class="t-status upcoming">● UPCOMING</div>
+        </div>
+        <div class="t-card-body">
+          <h3>Aqua Sprint State Championships</h3>
+          <div class="t-meta">
+            <span><i class="fa fa-calendar"></i> Aug 3 – Aug 5, 2025</span>
+            <span><i class="fa fa-location-dot"></i> SAI Aquatics Center, Delhi</span>
+          </div>
+          <div class="t-prize">
+            <span class="prize-label">Prize Pool</span>
+            <span class="prize-value">₹4,00,000</span>
+          </div>
+          <div class="t-card-footer">
+            <span class="t-slots">18 / 80 Slots filled</span>
+            <button class="btn-sm btn-accent" onclick="showModal('Aqua Sprint State Championships')">View Details</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════ REGISTRATION ══════════════════════ -->
+  <section class="section register-section" id="register">
+    <div class="register-wrapper">
+      <div class="register-info fade-up">
+        <span class="section-tag">📋 Player Portal</span>
+        <h2>Register as an <span class="accent">Athlete</span></h2>
+        <p>Join thousands of champions competing on SportSphere. Fill in your details and pick your battlefield.</p>
+        <ul class="register-perks">
+          <li><i class="fa fa-check-circle"></i> Instant confirmation email</li>
+          <li><i class="fa fa-check-circle"></i> Access to all registered tournaments</li>
+          <li><i class="fa fa-check-circle"></i> Dedicated athlete dashboard</li>
+          <li><i class="fa fa-check-circle"></i> Live bracket updates</li>
+        </ul>
+      </div>
+      <form class="register-form fade-up delay-2" id="registerForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Full Name</label>
+            <input type="text" id="fname" placeholder="Arjun Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" placeholder="arjun@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fphone">Phone Number</label>
+            <input type="tel" id="fphone" placeholder="+91 98765 43210" required />
+          </div>
+          <div class="form-group">
+            <label for="fsport">Sport</label>
+            <select id="fsport" required>
+              <option value="">Select sport...</option>
+              <option>Badminton</option>
+              <option>Cricket</option>
+              <option>Pickleball</option>
+              <option>Football</option>
+              <option>Tennis</option>
+              <option>Swimming</option>
+              <option>Basketball</option>
+              <option>Volleyball</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Skill Level</label>
+          <div class="skill-btns">
+            <button type="button" class="skill-btn" onclick="selectSkill(this,'Beginner')">Beginner</button>
+            <button type="button" class="skill-btn" onclick="selectSkill(this,'Intermediate')">Intermediate</button>
+            <button type="button" class="skill-btn" onclick="selectSkill(this,'Advanced')">Advanced</button>
+            <button type="button" class="skill-btn" onclick="selectSkill(this,'Professional')">Professional</button>
+          </div>
+          <input type="hidden" id="fskill" />
+        </div>
+        <div class="form-group">
+          <label for="ftournament">Preferred Tournament (Optional)</label>
+          <select id="ftournament">
+            <option value="">Select tournament...</option>
+            <option>National Badminton Open 2025</option>
+            <option>Premier League T20 Championship</option>
+            <option>India Open Pickleball Invitational</option>
+            <option>SphereCourt Tennis Masters</option>
+            <option>Aqua Sprint State Championships</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Submit Registration <i class="fa fa-arrow-right"></i></button>
+        <p class="form-note">* Your data is secure and will only be used for tournament management.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ TICKETS ══════════════════════ -->
+  <section class="section tickets-section" id="tickets">
+    <div class="section-header fade-up">
+      <span class="section-tag">🎫 Match Day</span>
+      <h2>Book Your <span class="accent">Tickets</span></h2>
+      <p>Be in the stands. Feel the energy. Cheer for your champion.</p>
+    </div>
+    <div class="ticket-grid" id="ticketGrid">
+
+      <div class="ticket-card fade-up">
+        <div class="ticket-left">
+          <div class="ticket-sport">🏸</div>
+          <div class="ticket-info">
+            <h4>National Badminton Open</h4>
+            <p>Semi-Final · Apr 21, 2025 · 4:00 PM</p>
+            <p class="ticket-venue"><i class="fa fa-location-dot"></i> Mumbai Sports Arena</p>
+          </div>
+        </div>
+        <div class="ticket-right">
+          <div class="ticket-type">
+            <div class="ticket-opt" id="t1-gen" onclick="selectTicket('t1','gen',this)">
+              <span class="ttype">General</span>
+              <span class="tprice">₹299</span>
+            </div>
+            <div class="ticket-opt selected" id="t1-vip" onclick="selectTicket('t1','vip',this)">
+              <span class="ttype">VIP</span>
+              <span class="tprice">₹899</span>
+            </div>
+          </div>
+          <button class="btn-sm btn-accent" onclick="bookTicket(this,'National Badminton Open – Semi-Final')">Book Now</button>
+        </div>
+        <div class="ticket-notch left"></div>
+        <div class="ticket-notch right"></div>
+      </div>
+
+      <div class="ticket-card fade-up delay-1">
+        <div class="ticket-left">
+          <div class="ticket-sport">🏏</div>
+          <div class="ticket-info">
+            <h4>T20 Championship Final</h4>
+            <p>Final · May 20, 2025 · 7:00 PM</p>
+            <p class="ticket-venue"><i class="fa fa-location-dot"></i> DY Patil Stadium</p>
+          </div>
+        </div>
+        <div class="ticket-right">
+          <div class="ticket-type">
+            <div class="ticket-opt selected" id="t2-gen" onclick="selectTicket('t2','gen',this)">
+              <span class="ttype">General</span>
+              <span class="tprice">₹499</span>
+            </div>
+            <div class="ticket-opt" id="t2-vip" onclick="selectTicket('t2','vip',this)">
+              <span class="ttype">VIP</span>
+              <span class="tprice">₹1,499</span>
+            </div>
+          </div>
+          <button class="btn-sm btn-accent" onclick="bookTicket(this,'T20 Championship Final')">Book Now</button>
+        </div>
+        <div class="ticket-notch left"></div>
+        <div class="ticket-notch right"></div>
+      </div>
+
+      <div class="ticket-card fade-up delay-2">
+        <div class="ticket-left">
+          <div class="ticket-sport">🎾</div>
+          <div class="ticket-info">
+            <h4>SphereCourt Tennis Masters</h4>
+            <p>Quarter-Final · Jul 14, 2025 · 2:00 PM</p>
+            <p class="ticket-venue"><i class="fa fa-location-dot"></i> Balewadi Sports Complex</p>
+          </div>
+        </div>
+        <div class="ticket-right">
+          <div class="ticket-type">
+            <div class="ticket-opt selected" id="t3-gen" onclick="selectTicket('t3','gen',this)">
+              <span class="ttype">General</span>
+              <span class="tprice">₹399</span>
+            </div>
+            <div class="ticket-opt" id="t3-vip" onclick="selectTicket('t3','vip',this)">
+              <span class="ttype">VIP</span>
+              <span class="tprice">₹1,099</span>
+            </div>
+          </div>
+          <button class="btn-sm btn-accent" onclick="bookTicket(this,'SphereCourt Tennis Masters – QF')">Book Now</button>
+        </div>
+        <div class="ticket-notch left"></div>
+        <div class="ticket-notch right"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════ LIVE SCORES ══════════════════════ -->
+  <section class="section live-section" id="live">
+    <div class="section-header fade-up">
+      <span class="section-tag live-pulse">🔴 Broadcasting Live</span>
+      <h2>Live <span class="accent">Scores</span></h2>
+      <p>Real-time match updates — refreshing every few seconds</p>
+    </div>
+    <div class="live-grid" id="liveGrid">
+      <!-- Populated by JS -->
+    </div>
+    <div class="live-ticker-wrap fade-up delay-2">
+      <div class="live-ticker-label">TICKER</div>
+      <div class="live-ticker">
+        <div class="ticker-content" id="tickerContent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ ABOUT ══════════════════════ -->
+  <section class="section about-section" id="about">
+    <div class="about-grid">
+      <div class="about-visual fade-up">
+        <div class="about-trophy">🏆</div>
+        <div class="about-rings">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+        </div>
+        <div class="about-card-float a1">1,200+ Athletes</div>
+        <div class="about-card-float a2">84 Tournaments</div>
+        <div class="about-card-float a3">Est. 2021</div>
+      </div>
+      <div class="about-content fade-up delay-2">
+        <span class="section-tag">🌐 Our Story</span>
+        <h2>Built by <span class="accent">Athletes</span>, for Athletes</h2>
+        <p class="about-lead">SportSphere was born in a small badminton court in Pune, where three college friends — Arjun, Meera, and Dev — struggled to organize even a simple local tournament. Spreadsheets crashed, registrations were lost, and scores were scribbled on napkins.</p>
+        <p>In 2021, they decided to build the platform they always wished existed. What started as a weekend project became India's fastest-growing sports tournament management platform, trusted by over 1,200 athletes and 84 tournaments across 12 cities.</p>
+        <blockquote class="about-quote">
+          "Every champion deserves a professional stage, whether it's a neighborhood court or a national arena."
+          <cite>— Arjun Menon, Co-Founder &amp; CEO</cite>
+        </blockquote>
+        <div class="about-values">
+          <div class="value"><i class="fa fa-bolt"></i><strong>Speed</strong><p>Instant registration, real-time results</p></div>
+          <div class="value"><i class="fa fa-shield-halved"></i><strong>Trust</strong><p>Secure, transparent, athlete-first</p></div>
+          <div class="value"><i class="fa fa-fire"></i><strong>Passion</strong><p>Built by competitors who get it</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CONTACT ══════════════════════ -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header fade-up">
+      <span class="section-tag">📬 Reach Us</span>
+      <h2>Get in <span class="accent">Touch</span></h2>
+      <p>Questions, partnerships, or just want to say hello? We're here.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-cards fade-up">
+        <div class="contact-item">
+          <i class="fa fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <p>hello@sportsphere.in</p>
+            <p>support@sportsphere.in</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa fa-phone"></i>
+          <div>
+            <strong>Phone</strong>
+            <p>+91 98765 43210</p>
+            <p>Mon–Fri, 9am–6pm IST</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa fa-location-dot"></i>
+          <div>
+            <strong>Office</strong>
+            <p>SportSphere HQ, Koregaon Park,<br/>Pune, Maharashtra 411001</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <form class="contact-form fade-up delay-2" id="contactForm" novalidate>
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="you@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Send Message <i class="fa fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo footer-logo">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">Sport<span class="accent">Sphere</span></span>
+        </a>
+        <p>India's premier tournament management platform. Built for champions, by champions.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <strong>Platform</strong>
+        <a href="#tournaments">Tournaments</a>
+        <a href="#register">Register</a>
+        <a href="#tickets">Tickets</a>
+        <a href="#live">Live Scores</a>
+      </div>
+      <div class="footer-links-col">
+        <strong>Company</strong>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Press Kit</a>
+        <a href="#">Careers</a>
+      </div>
+      <div class="footer-links-col">
+        <strong>Legal</strong>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 SportSphere Technologies Pvt. Ltd. All rights reserved.</p>
+      <p>Made with ❤️ in Pune, India</p>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════ MODAL ══════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()"><i class="fa fa-times"></i></button>
+      <h3 id="modalTitle">Tournament Details</h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ TOAST ══════════════════════ -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
